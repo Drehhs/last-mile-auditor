@@ -19,9 +19,9 @@ This project analyzes delivery performance patterns across Brazilian states, pro
 
 ## B. Project Links
 
-- **Link to Notebook**: [Google Colab Notebook](https://colab.research.google.com/) - *Upload `notebook/audit.ipynb` to Colab and set sharing to "Anyone with the link can view"*
-- **Link to Dashboard**: [Streamlit Cloud Dashboard](https://share.streamlit.io/) - *Deploy `dashboard/app.py` to Streamlit Cloud after pushing to GitHub*
-- **Link to Presentation**: [Presentation Slides](presentation/presentation_outline.md) - *Convert to PDF/PPT and upload to Google Drive with public sharing*
+- **Link to Notebook**: [Google Colab Notebook](https://colab.research.google.com/drive/1l5u66C0Nzm0OJaR6PZz8E5MNYUWcYTCv?usp=sharing) 
+- **Link to Dashboard**: [Streamlit Cloud Dashboard](https://last-mile-auditor-dm9i8vyr8csq5sduwso4gn.streamlit.app/) 
+- **Link to Presentation**: [Presentation Slides](https://drive.google.com/file/d/1ObVo866zNQrGNDmO0MzbzhKp2VPS5Abf/view?usp=sharing) 
 
 ---
 
@@ -49,17 +49,17 @@ This project analyzes delivery performance patterns across Brazilian states, pro
 
 ```
 last-mile-auditor/
-│── notebook/          # Jupyter notebook for analysis (audit.ipynb)
-│── dashboard/         # Streamlit dashboard (app.py)
-│── presentation/      # Presentation materials (presentation_outline.md)
-│── README.md          # This file
-│── requirements.txt   # Python dependencies
-│── .gitignore         # Excludes data folder and venv
+│── notebook/          (audit.ipynb)
+│── dashboard/         (app.py)
+│── presentation/      (presentation_outline.md)
+│── README.md          
+│── requirements.txt   
+│── .gitignore         
 ```
 
 ---
 
-## Setup Instructions (Google Colab - Recommended)
+## Setup Instructions (Google Colab )
 
 1. **Download Dataset**:
    - Go to: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
