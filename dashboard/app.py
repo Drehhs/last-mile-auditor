@@ -13,44 +13,16 @@ st.markdown("---")
 # Load data
 @st.cache_data
 def load_data():
-    orders = pd.read_csv('../data/olist_orders_dataset.csv')
-    reviews = pd.read_csv('../data/olist_order_reviews_dataset.csv')
-    customers = pd.read_csv('../data/olist_customers_dataset.csv')
-    
-    df = orders.merge(reviews, on='order_id', how='left')
-    df = df.merge(customers, on='customer_id', how='left')
+    df = pd.read_csv('dashboard_data.csv')
     
     # Convert dates
     date_cols = [
-        'order_purchase_timestamp',
         'order_delivered_customer_date',
         'order_estimated_delivery_date'
     ]
     
     for col in date_cols:
         df[col] = pd.to_datetime(df[col])
-    
-    # Create delay column
-    df['Days_Difference'] = (
-        df['order_delivered_customer_date'] - 
-        df['order_estimated_delivery_date']
-    ).dt.days
-    
-    # Create status classification
-    def classify_delay(x):
-        if pd.isna(x):
-            return 'Not Delivered'
-        elif x <= 0:
-            return 'On Time'
-        elif x <= 5:
-            return 'Late'
-        else:
-            return 'Super Late'
-    
-    df['Delivery_Status'] = df['Days_Difference'].apply(classify_delay)
-    
-    # Filter only delivered orders
-    df = df[df['order_status'] == 'delivered']
     
     return df
 

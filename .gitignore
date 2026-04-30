@@ -1,6 +1,9 @@
 # Data folder (contains large datasets)
 data/
 
+# Allow processed dashboard data
+!dashboard_data.csv
+
 # Virtual environment
 venv/
 env/
